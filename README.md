@@ -49,14 +49,14 @@ Bem-vindo ao meu perfil do GitHub! Sou formado em **Análise e Desenvolvimento d
 - 🛡️ **Experiência Operacional:** Mais de 2 anos atuando com monitoramento crítico, protocolos de SLA e triagem de ocorrências.
 - 🇪🇺 **Cidadania Europeia:** Dupla cidadania (Portuguesa), disponível para oportunidades presenciais em Sorocaba/SP, híbridas ou remotas.
 
-### 🛠 Tech Stack & Tools
+### 🛠 Tecnologias & Ferramentas
 
-**Cloud, Systems & Networking**  
+**Nuvem, Sistemas e Redes**  
 [![AWS](https://custom-icon-badges.demolab.com/badge/AWS-%23FF9900.svg?logo=aws&logoColor=white)](#)
 [![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#)
 [![Windows](https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white)](#)
 
-**Scripting, Web & Version Control**  
+**Scripts, Web e Controle de Versão**  
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
 [![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)](#)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](#)
