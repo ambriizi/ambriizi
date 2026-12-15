@@ -13,18 +13,17 @@ Welcome to my GitHub profile! I am a **Systems Analysis and Development (ADS)** 
 ### 🛠 Tech Stack & Tools
 
 **Cloud, Systems & Networking**  
-![AWS](https://shields.io)
-![Linux](https://shields.io)
-![Windows](https://shields.io)
-![Networking](https://shields.io)
+[![AWS](https://custom-icon-badges.demolab.com/badge/AWS-%23FF9900.svg?logo=aws&logoColor=white)](#)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#)
+[![Windows](https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white)](#)
 
 **Scripting, Web & Version Control**  
-![Python](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
+[![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)](#)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](#)
+[![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white)](#)
+[![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff)](#)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)](#)
 
 ### 📂 Featured Projects & Repositories
 
@@ -49,6 +48,21 @@ Bem-vindo ao meu perfil do GitHub! Sou formado em **Análise e Desenvolvimento d
 - 🎓 **Formação:** Graduado em Análise e Desenvolvimento de Sistemas (ADS).
 - 🛡️ **Experiência Operacional:** Mais de 2 anos atuando com monitoramento crítico, protocolos de SLA e triagem de ocorrências.
 - 🇪🇺 **Cidadania Europeia:** Dupla cidadania (Portuguesa), disponível para oportunidades presenciais em Sorocaba/SP, híbridas ou remotas.
+
+### 🛠 Tech Stack & Tools
+
+**Cloud, Systems & Networking**  
+[![AWS](https://custom-icon-badges.demolab.com/badge/AWS-%23FF9900.svg?logo=aws&logoColor=white)](#)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#)
+[![Windows](https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white)](#)
+
+**Scripting, Web & Version Control**  
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
+[![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)](#)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](#)
+[![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white)](#)
+[![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff)](#)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)](#)
 
 ### 📂 Projetos e Estudos em Destaque
 
