@@ -4,9 +4,9 @@ Welcome to my GitHub profile! I am a **Systems Analysis and Development (ADS)** 
 
 ### 🚀 About Me
 
+- 🎓 **Education:** Graduated in Systems Analysis and Development (ADS).
 - ☁️ **Cloud Journey:** Starting my intensive Cloud Computing training at *Escola da Nuvem* (AWS focus) in January 2027.
 - 🐧 **Hands-on Labs:** Practicing Linux administration, CLI, networking fundamentals, and Python scripting via *LabEx* and *Curso em Vídeo*.
-- 🎓 **Education:** Graduated in Systems Analysis and Development (ADS).
 - 🛡️ **Operations Background:** 2+ years in continuous monitoring, SLA compliance, and incident triage.
 - 🇪🇺 **EU Citizen:** Portuguese dual citizenship, open to local (Sorocaba/SP), hybrid, or international remote opportunities.
 
