@@ -14,8 +14,9 @@ Welcome to my GitHub profile! I am a Junior Front-End Developer with a degree in
 
 ### 🛠️ Tech Stack
 
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 <div align="left">
-  [Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+  ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
   <img width="40px" height="40px" alt="HTML5" src="https://github.com/user-attachments/assets/507f9400-dd80-4b5b-a363-8e7c79bfc2db" />
   <img width="40px" height="40px" alt="CSS3" src="https://github.com/user-attachments/assets/e63ff0cc-393a-40cb-a2c3-9c31e589f3ca" />
   <img width="40px" height="40px" alt="JAVASCRIPT" src="https://github.com/user-attachments/assets/8d7611ec-4e6c-4c46-a1af-71a87f8d9cdc" />
