@@ -32,6 +32,7 @@ Welcome to my GitHub profile! I am a **Systems Analysis and Development (ADS)** 
 ### 📬 Let's Connect!
 
 - **E-mail:** ambrizitech@gmail.com
+- **LinkedIn:** [Carlos Ambrizi](https://br.linkedin.com/in/ambriizi)
 
 ---
 
@@ -65,3 +66,8 @@ Bem-vindo ao meu perfil do GitHub! Sou formado em **Análise e Desenvolvimento d
 ### 📂 Projetos e Estudos em Destaque
 
 - 📁 **[Nail Designer Studio](https://carolambrizinails.com.br/):** Landing page comercial desenvolvida com HTML, CSS e JavaScript, com foco em SEO local e integração com WhatsApp.
+
+### 📬 Vamos nos conectar!
+
+- **E-mail:** ambrizitech@gmail.com
+- **LinkedIn:** [Carlos Ambrizi](https://br.linkedin.com/in/ambriizi)
