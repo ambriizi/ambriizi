@@ -27,7 +27,8 @@ Welcome to my GitHub profile! I am a **Systems Analysis and Development (ADS)** 
 
 ### 📂 Featured Projects & Repositories
 
-- 📁 **[Nail Designer Studio](https://carolambrizinails.com.br/):** Commercial landing page built with HTML, CSS, and JavaScript, featuring local SEO and WhatsApp integration.
+- 🐧 **[Linux & Networking Labs](https://github.com/ambriizi/linux-networking-labs):** Hands-on laboratories and technical notes covering Linux CLI, filesystem navigation, networking fundamentals, and operations scripts.
+- 🌐 **[Nail Designer Studio](https://carolambrizinails.com.br):** Commercial landing page built with HTML, CSS, and JavaScript, featuring local SEO and WhatsApp integration.
 
 ### 📬 Let's Connect!
 
@@ -65,7 +66,8 @@ Bem-vindo ao meu perfil do GitHub! Sou formado em **Análise e Desenvolvimento d
 
 ### 📂 Projetos e Estudos em Destaque
 
-- 📁 **[Nail Designer Studio](https://carolambrizinails.com.br/):** Landing page comercial desenvolvida com HTML, CSS e JavaScript, com foco em SEO local e integração com WhatsApp.
+- 🐧 **[Linux & Networking Labs](https://github.com/ambriizi/linux-networking-labs):** Laboratórios práticos e anotações técnicas cobrindo Linux CLI, navegação no sistema de arquivos, fundamentos de redes e scripts de operações.
+- 🌐 **[Nail Designer Studio](https://carolambrizinails.com.br):** Landing page comercial desenvolvida com HTML, CSS e JavaScript, com foco em SEO local e integração com WhatsApp.
 
 ### 📬 Vamos nos conectar!
 
