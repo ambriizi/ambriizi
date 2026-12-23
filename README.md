@@ -42,9 +42,9 @@ Bem-vindo ao meu perfil do GitHub! Sou formado em **Análise e Desenvolvimento d
 
 ### 🚀 Sobre Mim
 
+- 🎓 **Formação:** Graduado em Análise e Desenvolvimento de Sistemas (ADS).
 - ☁️ **Jornada Cloud:** Iniciando a formação em Computação em Nuvem pela *Escola da Nuvem* (foco em AWS) em Janeiro/2027.
 - 🐧 **Laboratórios Práticos:** Estudando administração Linux, linha de comando, fundamentos de redes e lógica/automação com Python pelo *LabEx* e *Curso em Vídeo*.
-- 🎓 **Formação:** Graduado em Análise e Desenvolvimento de Sistemas (ADS).
 - 🛡️ **Experiência Operacional:** Mais de 2 anos atuando com monitoramento crítico, protocolos de SLA e triagem de ocorrências.
 - 🇪🇺 **Cidadania Europeia:** Dupla cidadania (Portuguesa), disponível para oportunidades presenciais em Sorocaba/SP, híbridas ou remotas.
 
